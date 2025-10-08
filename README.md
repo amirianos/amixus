@@ -1,2 +1,2 @@
 # amixus
-An simple implementation of nexus
+A simple implementation of Nexus
